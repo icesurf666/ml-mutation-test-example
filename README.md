@@ -7,7 +7,7 @@ The original model answers all five rows correctly. Damage makes it lose two ans
 Run the test with Python 3.10 or later:
 
 ```bash
-python3 -m unittest -v
+python3 test_metric.py
 ```
 
 To reproduce the escaped mutation, change the final denominator in `metric.py` from `lost_count` to `len(truth)` and rerun the test. The result becomes `2 / 5 × 100 = 40`, and the assertion fails. Restore `lost_count` to make it pass again.
